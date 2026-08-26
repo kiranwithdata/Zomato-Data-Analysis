@@ -9,13 +9,6 @@ Excel | SQL | Power BI | Tableau | Power Query
 - Created KPI reports and interactive dashboards
 - Analyzed restaurant opening trends and growth
 - Built dashboards using Power BI, Tableau, and Excel
-## Dashboard Preview
-### Excel Dashboard
-![Excel Dashboard](Excel%20Dashboard.png)
-### Power BI Dashboard
-![Power BI Dashboard](power%20BI%20Dashboard.png)
-### Tableau Dashboard
-![Tableau Dashboard](tableau%20Dashboard.png)
 ## Key Insights
 - 9,551 restaurants analyzed
 - 15 countries and 141 cities covered
